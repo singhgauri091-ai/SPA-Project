@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KukuSpace — a lightweight single-page application demo.">
+  <title>kukuSpace | Simple work, in flow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/" data-link aria-label="kukuSpace home">
+        <span class="brand-mark">F</span><span>kukuspace</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="mainNav" aria-label="Main navigation">
+        <a href="/" data-link data-route="/">Home</a>
+        <a href="/features" data-link data-route="/features">Features</a>
+        <a href="/about" data-link data-route="/about">About</a>
+        <a href="/contact" data-link data-route="/contact">Contact</a>
+      </nav>
+      <a class="top-cta" href="/contact" data-link>Let's talk <span>↗</span></a>
+    </header>
+
+    <main id="app" tabindex="-1" aria-live="polite" aria-busy="false">
+      <div class="loading-state">Preparing your workspace…</div>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="/" data-link><span class="brand-mark">F</span><span>flowspace</span></a>
+      <span>© <span id="year"></span> kukuSpace. Built for better flow.</span>
+      <span class="footer-note">A vanilla JavaScript SPA demo</span>
+    </footer>
+  </div>
+</body>
+</html>
